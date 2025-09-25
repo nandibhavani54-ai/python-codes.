@@ -1,0 +1,17 @@
+#program  to check result based on marks
+
+#taking input from user
+marks = int(input("enter your marks ( 1 - 100 ): "))
+
+#checking condation
+if marks <= 35:
+    print("fail")
+
+elif 35 <= marks <= 59:
+    print("pass")
+
+elif 60 <= marks < 85:
+    print("first in class")
+
+elif  85 or above:
+     print ("distinction")
